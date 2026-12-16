@@ -1241,31 +1241,45 @@ a[href*="netlify.com"] {
     margin-top: 1.5rem;
 }
 
-.contact-btn.tg {
-    display: inline-flex;
+.contact-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.5rem;
+}
+
+.contact-btn {
+    display: flex;
     align-items: center;
     justify-content: center;
-    gap: 0.6rem;
-    width: 100%;
-    max-width: 360px;
-    padding: 1.1rem 2rem;
+    gap: 0.5rem;
+    padding: 1rem 1.25rem;
     border-radius: 12px;
     font-weight: 700;
-    font-size: 1.05rem;
+    font-size: 0.95rem;
     color: #ffffff !important;
-    background: #2AABEE;
-    transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
-    box-shadow: 0 8px 24px rgba(42, 171, 238, 0.25);
+    transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
 }
 
-.contact-btn.tg:hover {
-    background: #229ED9;
+.contact-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 12px 28px rgba(42, 171, 238, 0.4);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.3);
 }
+
+.contact-btn.tel { background: var(--primary); }
+.contact-btn.tel:hover { background: var(--primary-dark); }
+
+.contact-btn.wa { background: #25D366; }
+.contact-btn.wa:hover { background: #1ebe5a; }
+
+.contact-btn.tg { background: #2AABEE; }
+.contact-btn.tg:hover { background: #229ED9; }
+
+.contact-btn.vk { background: #0077FF; }
+.contact-btn.vk:hover { background: #0066DB; }
 
 .contact-note {
-    margin-top: 1rem;
+    margin-top: 1.25rem;
     font-size: 0.9rem;
     color: var(--text-muted);
 }
@@ -1548,11 +1562,17 @@ a[href*="netlify.com"] {
                 <div class="contact-form reveal">
                     <h2>Обсудим ваш проект?</h2>
                     <div class="contact-links">
+    <a href="tel:+79000000000" class="contact-btn tel">
+        📞 Позвонить
+    </a>
+    <a href="https://wa.me/79000000000" target="_blank" rel="noopener" class="contact-btn wa">
+        Написать в WhatsApp
+    </a>
     <a href="https://t.me/klavanbur" target="_blank" rel="noopener" class="contact-btn tg">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
-            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
-        </svg>
         Написать в Telegram
+    </a>
+    <a href="https://vk.com/" target="_blank" rel="noopener" class="contact-btn vk">
+        Написать в ВК
     </a>
 </div>
 <p class="contact-note">Отвечаю лично, обычно в течение 15 минут.</p>
